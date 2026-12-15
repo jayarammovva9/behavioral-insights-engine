@@ -167,5 +167,5 @@ streamlit run app/behavioral_insights_dashboard.py
 
 **Movva Jayaram**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: [jayarammovva9](https://github.com/jayarammovva9)
 
