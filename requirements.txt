@@ -1,0 +1,12 @@
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+tqdm
+nltk
+spacy
+vaderSentiment
+scikit-learn
+streamlit
+plotly
+python-dotenv
